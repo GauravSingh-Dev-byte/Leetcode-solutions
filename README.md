@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Simulation
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0075-sort-colors) |
 ## Sorting
 |  |
