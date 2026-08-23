@@ -1,0 +1,11 @@
+class Solution(object):
+    def containsDuplicate(self, nums):
+        a=set(nums)
+        if len(nums)!=len(a):
+            return True
+        return False
+        """
+        :type nums: List[int]
+        :rtype: bool
+        """
+        
