@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Simulation
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Sorting
 |  |
 | ------- |
@@ -48,10 +50,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0414-third-maximum-number) |
+| [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -69,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
 |  |
 | ------- |
