@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0495-teemo-attacking](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
+| [0575-distribute-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0575-distribute-candies) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Simulation
 |  |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
+| [0575-distribute-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0575-distribute-candies) |
 ## Greedy
 |  |
 | ------- |
