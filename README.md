@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Simulation
 |  |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
 ## Quicksort
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
+| [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
 ## Greedy
 |  |
 | ------- |
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
 ## String
 |  |
 | ------- |
