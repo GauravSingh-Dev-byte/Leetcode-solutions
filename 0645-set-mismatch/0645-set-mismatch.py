@@ -1,16 +1,16 @@
 class Solution(object):
     def findErrorNums(self, nums):
-        d={}
-        a=[]
-        for x in nums:
-            d[x]=d.get(x,0)+1
-        for x in range(1,len(nums)+1):
-            if d.get(x,0)==2:
-                a.append(x)
-        for x in range(1,len(nums)+1):
-            if x not in d:
-                a.append(x)
-        return a
+        s=set(nums)
+        fm=0
+        for n in range(1,len(nums)+1):
+            fm+=n
+        fd=0
+        for n in s:
+            fd+=n
+        a=0
+        for n in nums:
+            a+=n
+        return [a-fd,fm-fd]
         """
         :type nums: List[int]
         :rtype: List[int]
