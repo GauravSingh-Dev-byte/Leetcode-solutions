@@ -1,9 +1,17 @@
 class Solution(object):
     def dominantIndex(self, nums):
-        x=sorted(nums)
-        if x[-1]>=2*(x[-2]):
-            return nums.index(x[-1])
+        l=-1
+        s=l
+        for x in nums:
+            if x>l:
+                s=l
+                l=x
+            elif x>s:
+                s=x
+        if l>=2*s:
+            return nums.index(l)
         return -1
+
         """
         :type nums: List[int]
         :rtype: int
