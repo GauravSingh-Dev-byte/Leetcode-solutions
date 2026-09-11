@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0860-lemonade-change](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Simulation
 |  |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0605-can-place-flowers) |
+| [0860-lemonade-change](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0860-lemonade-change) |
 ## Dynamic Programming
 |  |
 | ------- |
