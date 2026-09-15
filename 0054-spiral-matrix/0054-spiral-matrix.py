@@ -3,10 +3,7 @@ class Solution(object):
         x=[]
         m=len(matrix)-1
         n=len(matrix[0])-1
-        tr=0
-        br=m
-        lc=0
-        rc=n
+        tr,br,lc,rc=0,m,0,n
         while tr<= br and lc<=rc:
             for i in range(lc,rc+1):
                 x.append(matrix[tr][i])
