@@ -2,17 +2,20 @@ class Solution(object):
     def findMissingAndRepeatedValues(self, grid):
         d={}
         ret=[]
+        asum=0
+        s=set()
         for x in grid:
             for y in x:
-                d[y]=d.get(y,0)+1
-        n=len(grid)
-        for x in d:
-            if d[x]==2:
-                ret.append(x)
-        for i in range(1,(n*n)+1):
-            if d.get(i,0)==0:
-                ret.append(i)
-                return ret
+                asum+=y
+                s.add(y)
+        ssum=sum(s)
+        ret.append(asum-ssum)
+        esum=sum(range(1,(len(grid)*len(grid))+1))
+        ret.append(esum-ssum)
+        return ret
+
+        
+                
             
         """
         :type grid: List[List[int]]
