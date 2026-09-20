@@ -1,12 +1,13 @@
 class Solution(object):
     def findMedianSortedArrays(self, nums1, nums2):
-        c= nums1+nums2
-        c.sort()
-        d=len(c)//2
-        if len(c)%2 ==0:
-            return(float((c[d-1]+c[d])/2.0))
+        nums3= nums1+nums2
+
+        nums3.sort()
+        n=len(nums3)
+        if n%2==0:
+            return float((nums3[n//2]+nums3[(n//2)-1]))/2
         else:
-            return float(c[d])
+            return nums3[n//2]
 
         """
         :type nums1: List[int]
