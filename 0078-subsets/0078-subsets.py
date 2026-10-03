@@ -1,13 +1,20 @@
 class Solution(object):
     def subs(self, nums, ans, i, ret):
+        #For whenever it hits the limit(base case)-
         if i == len(nums):
             ret.append(ans[:])
             return
+        
+        #including the next element-
         ans.append(nums[i])
         self.subs(nums,ans,i+1,ret)
 
+        #excluding the last element that was included-
         ans.pop()
+
+        #including further elements-
         self.subs(nums,ans,i+1,ret)
+        
     def subsets(self, nums):
         ans=[]
         ret=[]
