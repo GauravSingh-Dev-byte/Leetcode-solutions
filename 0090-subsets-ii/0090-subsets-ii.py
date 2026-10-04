@@ -12,9 +12,11 @@ class Solution(object):
         #excluding the last element that was included-
         ans.pop()
 
-        #including further elements-
+        #(excluding the elements that reccur from making duplicate subsets-)
         while i<len(nums)-1 and nums[i]==nums[i+1]:
             i+=1
+            
+        #including further elements-
         self.subs(nums,ans,i+1,ret)
         
     def subsetsWithDup(self, nums):
