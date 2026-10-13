@@ -148,6 +148,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
