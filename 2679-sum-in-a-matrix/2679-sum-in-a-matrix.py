@@ -7,8 +7,8 @@ class Solution(object):
             m=-1
             for j in range(len(nums)):
                 m=max(nums[j][i],m)
-            if m > 0:
-                x+=m
+            
+            x+=m
         return x
         """
         :type nums: List[List[int]]
