@@ -57,6 +57,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0860-lemonade-change](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0896-monotonic-array) |
 | [2643-row-with-maximum-ones](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2643-row-with-maximum-ones) |
+| [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Simulation
@@ -66,6 +67,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0059-spiral-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0495-teemo-attacking](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0682-baseball-game) |
+| [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Two Pointers
 |  |
@@ -97,6 +99,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 ## Quicksort
 |  |
 | ------- |
@@ -204,6 +207,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0074-search-a-2d-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [2643-row-with-maximum-ones](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2643-row-with-maximum-ones) |
+| [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Divide and Conquer
 |  |
@@ -237,4 +241,8 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0037-sudoku-solver) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 <!---LeetCode Topics End-->
