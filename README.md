@@ -171,6 +171,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | ------- |
 | [0078-subsets](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0191-number-of-1-bits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Pigeonhole Principle
 |  |
