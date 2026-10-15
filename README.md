@@ -151,6 +151,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0007-reverse-integer](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
+| [0172-factorial-trailing-zeroes](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
