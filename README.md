@@ -29,6 +29,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0090-subsets-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0137-single-number-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0228-summary-ranges) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | ------- |
 | [0078-subsets](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0137-single-number-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
