@@ -92,6 +92,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0075-sort-colors](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0414-third-maximum-number) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0037-sudoku-solver](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0171-excel-sheet-column-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
+| [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Trie
 |  |
 | ------- |
