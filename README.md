@@ -17,6 +17,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0033-search-in-rotated-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0054-spiral-matrix) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0052-n-queens-ii) |
