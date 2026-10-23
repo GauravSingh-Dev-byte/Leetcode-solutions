@@ -10,7 +10,6 @@ class Solution(object):
         m=(s+e)//2
         x=n
         while (e>=s):
-        
             if isBadVersion(m):
                 x=min(x,m)
                 e=m-1
