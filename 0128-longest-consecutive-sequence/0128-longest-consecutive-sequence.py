@@ -8,11 +8,12 @@ class Solution(object):
         m=1
         for i in range(1,len(nums)):
             if nums[i]-nums[i-1]==1:
-                t+=1
-                m=max(t,m)
+                t+=1 
             else:
+                m=max(t,m)
                 t=1
-        return m
+                
+        return max(m,t)
         """
         :type nums: List[int]
         :rtype: int
