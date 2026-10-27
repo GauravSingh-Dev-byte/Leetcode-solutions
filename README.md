@@ -31,6 +31,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0090-subsets-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0001-two-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0037-sudoku-solver) |
+| [0128-longest-consecutive-sequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
@@ -274,4 +276,8 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0278-first-bad-version) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
