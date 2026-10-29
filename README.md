@@ -33,6 +33,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0137-single-number-ii) |
+| [0162-find-peak-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0228-summary-ranges) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0033-search-in-rotated-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0162-find-peak-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0278-first-bad-version) |
