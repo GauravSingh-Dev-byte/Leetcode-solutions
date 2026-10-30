@@ -41,6 +41,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -213,6 +216,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 ## Prefix Sum
 |  |
@@ -236,6 +240,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0004-median-of-two-sorted-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0191-number-of-1-bits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -269,6 +274,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 ## Number Theory
 |  |
@@ -282,4 +288,12 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
