@@ -64,6 +64,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0896-monotonic-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0896-monotonic-array) |
 | [2643-row-with-maximum-ones](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2643-row-with-maximum-ones) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
+| [2784-check-if-array-is-good](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Simulation
@@ -109,6 +110,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
+| [2784-check-if-array-is-good](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 ## Quicksort
 |  |
 | ------- |
@@ -137,6 +139,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0575-distribute-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
+| [2784-check-if-array-is-good](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Greedy
 |  |
