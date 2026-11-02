@@ -62,6 +62,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0747-largest-number-at-least-twice-of-others](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0860-lemonade-change](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0896-monotonic-array) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2643-row-with-maximum-ones](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2643-row-with-maximum-ones) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2784-check-if-array-is-good](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
