@@ -43,6 +43,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0287-find-the-duplicate-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0413-arithmetic-slices](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0413-arithmetic-slices) |
 | [0414-third-maximum-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
@@ -156,11 +157,13 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0118-pascals-triangle](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
+| [0413-arithmetic-slices](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0413-arithmetic-slices) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
+| [0413-arithmetic-slices](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0413-arithmetic-slices) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 ## Math
