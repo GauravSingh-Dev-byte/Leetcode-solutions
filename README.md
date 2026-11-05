@@ -64,6 +64,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0860-lemonade-change](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0896-monotonic-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
 | [2643-row-with-maximum-ones](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2643-row-with-maximum-ones) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2784-check-if-array-is-good](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0495-teemo-attacking](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0682-baseball-game) |
+| [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Two Pointers
@@ -241,6 +243,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0059-spiral-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
 | [2643-row-with-maximum-ones](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2643-row-with-maximum-ones) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -306,4 +309,12 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Depth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
