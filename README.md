@@ -180,6 +180,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0189-rotate-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -320,4 +321,8 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
