@@ -180,6 +180,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0189-rotate-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -325,4 +326,24 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0326-power-of-three) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
