@@ -138,6 +138,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0131-palindrome-partitioning](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 ## Trie
 |  |
@@ -233,6 +235,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Counting
 |  |
 | ------- |
+| [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 ## Prefix Sum
