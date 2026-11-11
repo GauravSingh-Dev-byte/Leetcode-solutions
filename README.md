@@ -136,6 +136,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0128-longest-consecutive-sequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0205-isomorphic-strings](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0014-longest-common-prefix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0131-palindrome-partitioning](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
