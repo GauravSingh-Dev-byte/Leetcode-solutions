@@ -37,6 +37,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0228-summary-ranges) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0413-arithmetic-slices](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0413-arithmetic-slices) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0074-search-a-2d-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0278-first-bad-version) |
@@ -248,6 +251,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0724-find-pivot-index) |
 ## Matrix
