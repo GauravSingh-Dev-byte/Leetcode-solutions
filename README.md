@@ -340,6 +340,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0326-power-of-three](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0326-power-of-three) |
 ## Brainteaser
 |  |
@@ -361,4 +362,8 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0292-nim-game) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
