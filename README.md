@@ -349,6 +349,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0326-power-of-three](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0326-power-of-three) |
 ## Brainteaser
@@ -375,6 +376,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0138-copy-list-with-random-pointer](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
