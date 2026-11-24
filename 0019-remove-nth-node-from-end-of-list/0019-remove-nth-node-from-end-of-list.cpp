@@ -11,7 +11,7 @@
 class Solution {
 public:
     ListNode* removeNthFromEnd(ListNode* head, int n) {
-        /*ListNode* f=head;
+        ListNode* f=head;
         ListNode* s=head;
         while (n>0)
         {
@@ -30,9 +30,9 @@ public:
         }
         f->next=f->next->next;
         return head;
-        */
+        
 
-        int c=0;
+        /*int c=0;
         ListNode* t=head;
         while (t!=NULL)
         {
@@ -57,7 +57,7 @@ public:
             c-=1;
 
         }
-        return head;
+        return head;*/
         
     }
 };
