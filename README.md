@@ -234,6 +234,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0682-baseball-game) |
@@ -397,4 +399,8 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0234-palindrome-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
