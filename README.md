@@ -110,6 +110,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0349-intersection-of-two-arrays](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -247,6 +248,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
