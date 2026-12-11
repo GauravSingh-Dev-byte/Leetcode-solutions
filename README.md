@@ -36,6 +36,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0137-single-number-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0141-linked-list-cycle](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0143-reorder-list) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0074-search-a-2d-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0268-missing-number) |
