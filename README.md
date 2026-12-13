@@ -256,6 +256,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [1844-replace-all-digits-with-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
