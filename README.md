@@ -20,6 +20,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0037-sudoku-solver](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0054-spiral-matrix) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
@@ -267,6 +270,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -274,6 +278,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 ## Counting
 |  |
