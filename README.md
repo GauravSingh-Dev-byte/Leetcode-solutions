@@ -272,6 +272,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0020-valid-parentheses](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0682-baseball-game) |
@@ -446,4 +447,8 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
