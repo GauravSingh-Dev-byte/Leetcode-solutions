@@ -220,6 +220,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2235-add-two-integers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
 |  |
@@ -354,6 +355,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 ## Interactive
 |  |
 | ------- |
