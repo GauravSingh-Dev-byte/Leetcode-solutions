@@ -72,6 +72,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0896-monotonic-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0896-monotonic-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1929-concatenation-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0495-teemo-attacking](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0682-baseball-game) |
+| [1929-concatenation-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
 | [2679-sum-in-a-matrix](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
