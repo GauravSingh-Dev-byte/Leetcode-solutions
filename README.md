@@ -70,6 +70,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0747-largest-number-at-least-twice-of-others](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0860-lemonade-change](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0896-monotonic-array) |
+| [1207-unique-number-of-occurrences](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0575-distribute-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
+| [1207-unique-number-of-occurrences](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [2295-replace-elements-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2784-check-if-array-is-good](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
