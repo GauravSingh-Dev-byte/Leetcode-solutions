@@ -229,6 +229,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2235-add-two-integers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2469-convert-the-temperature) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
 |  |
