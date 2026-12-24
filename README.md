@@ -189,6 +189,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0860-lemonade-change) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0205-isomorphic-strings](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
+| [0402-remove-k-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1844-replace-all-digits-with-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0143-reorder-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0682-baseball-game) |
 ## Monotonic Stack
@@ -293,6 +296,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | ------- |
 | [0042-trapping-rain-water](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 ## Counting
 |  |
