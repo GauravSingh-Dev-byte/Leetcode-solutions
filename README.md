@@ -74,6 +74,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0896-monotonic-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0896-monotonic-array) |
 | [1207-unique-number-of-occurrences](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1480-running-sum-of-1d-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0209-minimum-size-subarray-sum](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [1480-running-sum-of-1d-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
 | ------- |
