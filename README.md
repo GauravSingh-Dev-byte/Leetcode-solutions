@@ -491,4 +491,8 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
