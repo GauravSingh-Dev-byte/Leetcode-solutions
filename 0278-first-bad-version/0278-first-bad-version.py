@@ -5,18 +5,17 @@
 
 class Solution(object):
     def firstBadVersion(self, n):
+        x=0
         s=0
         e=n
         m=(s+e)//2
-        x=n
-        while (e>=s):
+        while(s<=e):
             if isBadVersion(m):
-                x=min(x,m)
                 e=m-1
+                x=m
             else:
                 s=m+1
             m=(s+e)//2
-
         return x
         """
         :type n: int
