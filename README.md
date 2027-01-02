@@ -185,6 +185,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0594-longest-harmonious-subsequence](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2784-check-if-array-is-good](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [2965-find-missing-and-repeated-values](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions solved throughout the DSA training period!
 | [0299-bulls-and-cows](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0402-remove-k-digits](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [1796-second-largest-digit-in-a-string](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/GauravSingh-Dev-byte/Leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
